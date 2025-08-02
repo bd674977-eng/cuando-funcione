@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "cuando funcione": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
